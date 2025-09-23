@@ -1,0 +1,5 @@
+# Generate requirements.txt from poetry
+poetry export -f requirements.txt --output requirements.txt --without-hashes
+
+# Or if you want to include dev dependencies (for development)
+poetry export -f requirements.txt --output requirements.txt --without-hashes --dev
