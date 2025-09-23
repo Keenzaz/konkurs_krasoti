@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: konkurs-krasoti
+    env: python
+    plan: free
+    buildCommand: poetry install --no-dev
+    startCommand: poetry run python app.py  # or whatever your main file is
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0  # Use a version compatible with your project
